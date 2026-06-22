@@ -5,8 +5,8 @@
   /* Color Tokens */
   --color-primary: #F97316;
   --color-primary-hover: #FB923C;
-  --color-cta: #22C55E;
-  --color-cta-hover: #16A34A;
+  --color-cta: #F97316;
+  --color-cta-hover: #FB923C;
   --color-purple: #8B5CF6;
   --color-purple-hover: #A78BFA;
   
@@ -132,13 +132,13 @@ img {
 .btn-primary {
   background-color: var(--color-cta);
   color: var(--color-text-primary);
-  box-shadow: 0 4px 12px rgba(34, 197, 94, 0.2);
+  box-shadow: 0 4px 12px rgba(249, 115, 22, 0.2);
 }
 
 .btn-primary:hover {
   background-color: var(--color-cta-hover);
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(34, 197, 94, 0.4);
+  box-shadow: 0 6px 20px rgba(249, 115, 22, 0.4);
 }
 
 .btn-secondary {
